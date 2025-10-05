@@ -1,0 +1,22 @@
+# Core
+streamlit
+pandas==1.5.3
+numpy
+scikit-learn
+matplotlib
+seaborn
+
+# Models
+xgboost
+pmdarima          # for ARIMA
+tensorflow        # for LSTM Deep Learning
+keras
+
+# Optional Forecasting (safe import)
+prophet           # Prophet (will skip gracefully if fails)
+
+# Explainability
+shap
+
+# Utility
+joblib
